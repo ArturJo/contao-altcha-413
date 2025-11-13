@@ -1,0 +1,20 @@
+{
+  "name":"arturjo/contao-altcha-bundle",
+  "description":"ALTCHA integration for Contao 4.13",
+  "type":"contao-bundle",
+  "license":"MIT",
+  "version":"0.2.0",
+  "require":{
+    "php":">=7.2",
+    "contao/core-bundle":"4.13.*",
+    "altcha-org/altcha":"^1.0"
+  },
+  "autoload":{
+    "psr-4":{
+      "Arturjo\\ContaoAltchaBundle\\":"src/Arturjo/ContaoAltchaBundle/"
+    }
+  },
+  "extra":{
+    "contao-manager-plugin":"Arturjo\\ContaoAltchaBundle\\ContaoManager\\Plugin"
+  }
+}

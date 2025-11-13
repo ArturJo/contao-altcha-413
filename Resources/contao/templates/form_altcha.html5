@@ -1,0 +1,4 @@
+<div class="widget widget-altcha">
+<altcha-widget challengeurl="/altcha/challenge.php" verifyurl="/altcha/verify.php" auto></altcha-widget>
+</div>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@altcha/altcha"></script>
